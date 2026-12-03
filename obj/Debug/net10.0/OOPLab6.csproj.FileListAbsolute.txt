@@ -1,0 +1,14 @@
+/Users/mariana/Documents/OOPLab6/bin/Debug/net10.0/OOPLab6
+/Users/mariana/Documents/OOPLab6/bin/Debug/net10.0/OOPLab6.deps.json
+/Users/mariana/Documents/OOPLab6/bin/Debug/net10.0/OOPLab6.runtimeconfig.json
+/Users/mariana/Documents/OOPLab6/bin/Debug/net10.0/OOPLab6.dll
+/Users/mariana/Documents/OOPLab6/bin/Debug/net10.0/OOPLab6.pdb
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/OOPLab6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/OOPLab6.AssemblyInfoInputs.cache
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/OOPLab6.AssemblyInfo.cs
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/OOPLab6.csproj.CoreCompileInputs.cache
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/OOPLab6.dll
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/refint/OOPLab6.dll
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/OOPLab6.pdb
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/OOPLab6.genruntimeconfig.cache
+/Users/mariana/Documents/OOPLab6/obj/Debug/net10.0/ref/OOPLab6.dll
